@@ -1,0 +1,67 @@
+[
+  {
+    "action": "download",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/sopha.txt",
+    "localPath": "c:\\Users\\admin\\AppData\\Local\\Temp\\ssh-lite\\c12026c0\\pi_ee92353f\\[pi@192.168.0.2] sopha.txt",
+    "fileSize": 1,
+    "success": true,
+    "timestamp": "2026-12-29T08:38:39.905Z"
+  },
+  {
+    "action": "download",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/Sitech_CPU_Traffic/CPU/main.c",
+    "localPath": "c:\\Users\\admin\\AppData\\Local\\Temp\\ssh-lite\\c12026c0\\CPU_74a5db91\\[pi@192.168.0.2] main.c",
+    "fileSize": 282103,
+    "success": true,
+    "timestamp": "2026-12-30T03:10:52.209Z"
+  },
+  {
+    "action": "download",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/Sitech_CPU_Traffic/CPU/main.c",
+    "localPath": "c:\\Users\\admin\\AppData\\Local\\Temp\\ssh-lite\\c12026c0\\CPU_74a5db91\\[pi@192.168.0.2] main.c",
+    "fileSize": 282534,
+    "success": true,
+    "timestamp": "2026-12-30T03:20:33.065Z"
+  },
+  {
+    "action": "download",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/Sitech_CPU_Traffic/CPU/main.c",
+    "localPath": "c:\\Users\\admin\\Downloads\\main.c",
+    "fileSize": 282534,
+    "success": true,
+    "timestamp": "2026-12-30T03:20:39.381Z"
+  },
+  {
+    "action": "delete",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/qt44_261230.b7GzwcB1",
+    "fileSize": 4096,
+    "success": true,
+    "timestamp": "2026-12-30T03:21:11.640Z"
+  },
+  {
+    "action": "download",
+    "connectionId": "192.168.0.2:22:pi",
+    "hostName": "pi_local",
+    "username": "pi",
+    "remotePath": "/home/pi/GPS/gps",
+    "localPath": "c:\\Users\\admin\\AppData\\Local\\Temp\\ssh-lite\\c12026c0\\GPS_794939b9\\[pi@192.168.0.2] gps",
+    "fileSize": 13060,
+    "success": true,
+    "timestamp": "2026-12-30T03:21:37.139Z"
+  }
+]
